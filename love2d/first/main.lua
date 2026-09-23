@@ -17,6 +17,7 @@ function love.update(dt)
 end
 
 function love.keypressed(key)
+	love.graphics.print("slkjsldkj", 100, 100)
 	love.graphics.print("hohohohohoho" .. key, 50, 100)
 	print("hohoho" .. key)
 	x = x + 10
